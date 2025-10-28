@@ -4,6 +4,7 @@
 benefitting
 occurences?
 dnt$
+^didnt$
 ^dependan.*
 ^develope$
 ^developement$
