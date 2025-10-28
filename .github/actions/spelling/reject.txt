@@ -1,7 +1,9 @@
+^aroynt
 ^attache$
 ^bellows?$
 benefitting
 occurences?
+dnt$
 ^dependan.*
 ^develope$
 ^developement$
